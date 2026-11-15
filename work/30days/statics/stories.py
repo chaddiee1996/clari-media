@@ -222,8 +222,8 @@ def story_T(d):
     frame = (f'<div class="abs" style="left:{fx}px;top:{fy}px;width:{fw}px;height:{fh}px;border-radius:36px;overflow:hidden;transform:rotate(-2.5deg);'
              f'box-shadow:0 40px 80px rgba(16,4,40,.5), 0 0 0 14px #FFF8EC">'
              + (f'<img src="../assets/{d["img"]}" style="display:block;width:{fw}px;height:{fh}px;object-fit:cover">' if d.get('img') else f'<svg width="{fw}" height="{fh}" viewBox="0 0 {fw} {fh}" xmlns="http://www.w3.org/2000/svg">{K.DEFS}{st}</svg>') +
-             f'<div style="position:absolute;left:36px;bottom:36px;width:110px;height:110px;border-radius:50%;background:rgba(255,248,236,.88);display:flex;align-items:center;justify-content:center">'
-             f'<svg width="44" height="48" viewBox="0 0 60 64"><path d="M8 4 L56 32 L8 60Z" fill="#4A2070"/></svg></div></div>')
+             ('' if d.get('noplay') else f'<div style="position:absolute;left:36px;bottom:36px;width:110px;height:110px;border-radius:50%;background:rgba(255,248,236,.88);display:flex;align-items:center;justify-content:center">'
+             f'<svg width="44" height="48" viewBox="0 0 60 64"><path d="M8 4 L56 32 L8 60Z" fill="#4A2070"/></svg></div>') + '</div>')
     pill = (f'<div class="abs" style="left:{fx+fw-200}px;top:{fy+fh-50}px;transform:rotate(4deg);background:#F7B6CD;border-radius:60px;padding:22px 40px;box-shadow:0 14px 30px rgba(16,4,40,.35)">'
             f'<p class="lab" style="font-size:48px;color:#22103F;letter-spacing:.12em">New post</p></div>')
     cells = f'''<div class="cell" style="left:0;width:{W}px;height:{H}px;padding:{TOP+40}px {R}px 0 {L}px">{lab('Today on our feed')}</div>'''
