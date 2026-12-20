@@ -271,7 +271,7 @@
     "r": "Primary care doctor"
    },
    {
-    "t": "@H",
+    "t": "@H R",
     "tr": "@hormone",
     "l": "HRT",
     "r": "Hormone therapy"
@@ -435,11 +435,11 @@
    {
     "t": 6.1,
     "y": 500,
-    "text": "About *1 in 3* midlife women in a US study weren’t sure if perimenopause had started."
+    "text": "About *1 in 3* midlife women weren’t sure if perimenopause had started."
    },
    {
     "t": 9.0,
-    "y": 1010,
+    "y": 1030,
     "cls": "y",
     "text": "Not sure? Start noticing."
    }
