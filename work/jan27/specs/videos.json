@@ -937,11 +937,12 @@
    },
    {
     "t": 4.6,
-    "s": 1.22,
-    "y": -170
+    "s": 1.12,
+    "y": -20
    }
   ],
-  "endAt": 8.8
+  "endAt": 8.8,
+  "tagOut": 4.3
  },
  "V22": {
   "format": "H",
@@ -957,7 +958,7 @@
   "evidence": [
    {
     "t": "@Blue",
-    "y": 860,
+    "y": 800,
     "text": "“Blue Monday” began as a travel company press release.",
     "src": "Sky Travel, 2005",
     "out": "@Low-0.3"
@@ -974,7 +975,8 @@
     "y": 700,
     "text": "If that’s you, tell your doctor."
    }
-  ]
+  ],
+  "qY": 380
  },
  "V23": {
   "format": "C",
@@ -990,7 +992,7 @@
    },
    {
     "text": "*That’s the data.*",
-    "y": 520,
+    "y": 650,
     "t": "@That's"
    }
   ],
@@ -1024,7 +1026,7 @@
     "text": "You didn’t miss the lesson."
    },
    {
-    "t": "@For",
+    "t": "@For most",
     "y": 640,
     "cls": "p",
     "text": "For most women, *there wasn’t one.*"
