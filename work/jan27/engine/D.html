@@ -27,7 +27,8 @@ window.FORMAT={build(s){S=s;s.capBg='rgba(36,16,58,.92)';s.headers=s.headers||['
   const hs=E.eoq(E.lin(t,0,.6));E.set(L.hook,{y:20*(1-hs)-50*ho,o:1-ho});E.sweep(L.hook,t,.3);
   // split opens: panels slide from the centre at the start
   const sp=E.eoq(E.lin(t,0,.7));document.getElementById('L').style.transform=`translateX(${-40*(1-sp)}px)`;document.getElementById('R').style.transform=`translateX(${40*(1-sp)}px)`;
-  document.getElementById('div').style.transform=`scaleY(${sp})`;
+  const dv=E.eoq(E.lin(t,S.hdrAt,S.hdrAt+.5));const dvo=S.rowsOut?E.eio(E.lin(t,S.rowsOut,S.rowsOut+.35)):0;
+  const D=document.getElementById('div');D.style.transform=`scaleY(${dv})`;D.style.opacity=.85*(1-dvo);
   const ha=E.eoq(E.lin(t,S.hdrAt,S.hdrAt+.45));
   [L.h1,L.h2].forEach((h,i)=>E.set(h,{y:50*(1-E.eoq(E.lin(t,S.hdrAt+i*.12,S.hdrAt+i*.12+.45))),o:E.lin(t,S.hdrAt+i*.12,S.hdrAt+i*.12+.25)}));
   const ro=S.rowsOut?E.eio(E.lin(t,S.rowsOut,S.rowsOut+.35)):0;

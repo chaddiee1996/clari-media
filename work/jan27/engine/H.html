@@ -19,7 +19,9 @@ window.FORMAT={build(s){S=s;s.stripInk='#FFF6EA';s.capBg='rgba(247,242,232,.95)'
   L.ev=s.evidence.map(e=>E.el('div','ev',`top:${e.y}px`,`${e.text}${e.src?`<small>${e.src}</small>`:''}`));
   L.close=(s.close||[]).map(c=>E.el('div','close',`top:${c.y}px`,E.rich(c.text)));
   // stamp sits over the quote card's lower right, rotated
-  L.st.style.left=(s.stampX??300)+'px';L.st.style.top=(s.stampY??(L.q.offsetHeight-90))+'px';
+  let sf=62;while(L.st.offsetWidth>600&&sf>36){sf-=2;L.st.style.fontSize=sf+'px';}
+  L.st.style.left=Math.min(s.stampX??300,768-L.st.offsetWidth-24)+'px';
+  L.ev.forEach((el,i)=>{if(s.evidence[i].text.length>60)el.style.fontSize='48px';const b=s.evidence[i].y+el.offsetHeight;if(b>1104)el.style.top=(1104-el.offsetHeight)+'px';});L.st.style.top=(s.stampY??(L.q.offsetHeight-90))+'px';
 },seek(t){
   const qs=E.eoq(E.lin(t,0,.6));const shake=Math.sin(t*60)*6*Math.max(0,1-E.lin(t,S.stampAt,S.stampAt+.25))*(t>S.stampAt?1:0);
   const qo=S.qOut?E.eio(E.lin(t,S.qOut,S.qOut+.4)):0;

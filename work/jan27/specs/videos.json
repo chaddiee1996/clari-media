@@ -577,7 +577,7 @@
    "dir": "/home/claude/build/rec_summary",
    "frames": 158,
    "t0": 0.8,
-   "end": 112,
+   "end": 95,
    "taps": []
   },
   "heads": [
@@ -752,20 +752,20 @@
   "evidence": [
    {
     "t": "@The",
-    "y": 480,
+    "y": 450,
     "text": "The Equality Act and health and safety law cover employers of every size.",
     "src": "Acas · UK",
     "out": "@And from-0.25"
    },
    {
     "t": "@Bigger",
-    "y": 800,
+    "y": 770,
     "text": "Employers with 250 or more staff can publish menopause action plans now.",
     "src": "GOV.UK · UK"
    },
    {
     "t": "@And from",
-    "y": 480,
+    "y": 450,
     "text": "Due to be required from spring 2027, subject to new law.",
     "src": "GOV.UK · UK"
    }

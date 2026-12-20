@@ -123,3 +123,9 @@ what has been built, pushed and scheduled. Update it after every step and push.
 | S6 | 2027-01-17 | story | yes | |  |
 | S7 | 2027-01-20 | story | yes | |  |
 | S8 | 2027-01-24 | story | yes | |  |
+
+## 20 Dec 14:30 update
+- Metricool: all 28 TikTok photo posts, 12 IG carousels, 8 IG stories SCHEDULED (ids in specs/scheduled.json). Payloads for everything are in specs/calls.json (built by tools/payloads.py).
+- Videos NOT yet scheduled. Metricool copies media at scheduling time, so only schedule after the final mp4 is pushed.
+- QC round 2 found and fixed engine faults: E card overflow and see-through stack, F heading over tag, V13 0% rings (rec end now 95), D divider through hook, B dim card showing through, H stamp off card and evidence under captions (V17 y 450/770/450).
+- Re-render queue (build/rerun.sh, log build/run2.log, ends DONE2): V4 V6 V9 V10 V11 V13 V14 V15 V17 V19.

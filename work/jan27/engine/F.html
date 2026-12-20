@@ -19,6 +19,7 @@ window.FORMAT={build(s){S=s;
   L.phone=E.el('div','',null,'',L.cam);L.phone.id='phone';L.scr=E.el('div','',null,'',L.phone);L.scr.id='scr';
   L.img=E.el('img','',null,null,L.scr);L.rip=E.el('div','',null,'',L.scr);L.rip.id='rip';
   L.hd=s.heads.map(h=>E.el('div','hd '+(h.cls||''),`top:${h.y||392}px`,E.rich(h.text)));
+  L.hd.forEach(el=>{let fs=parseFloat(getComputedStyle(el).fontSize);while(el.offsetHeight>fs*1.1*2+6&&fs>56){fs-=2;el.style.fontSize=fs+'px';}});
   if(s.stopwatch){L.sw=E.el('div','',null,'<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#F7B8CF" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.5M10 2.5h4"/></svg><span id="swt">0:00.0</span>');L.sw.id='sw';}
   L.tag=E.el('div','',null,s.tag||'The real Clari app');L.tag.id='tag';
   L.last=-1;

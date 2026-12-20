@@ -28,7 +28,7 @@ window.FORMAT={build(s){S=s;s.stripInk='#FFF6EA';
     const typing=t<it.t1+.05&&(i===S.items.length-1||t<S.items[i+1].t0);
     e.innerHTML=it.text.slice(0,n).replace(/&/g,'&amp;')+(typing&&(t<it.t1||Math.floor(t*2.4)%2===0)?'<span class="caret"></span>':'');});
   const d=E.eio(E.lin(t,S.dimAt,S.dimAt+.6));
-  L.card.style.filter=`brightness(${1-.82*d}) blur(${6*d}px)`;L.card.style.transform=`translateY(${40*d}px) scale(${1-.06*d}) rotate(${-1.2*d}deg)`;
+  L.card.style.filter=`brightness(${1-.82*d}) blur(${10*d}px)`;L.card.style.opacity=1-.93*d;L.card.style.transform=`translateY(${40*d}px) scale(${1-.06*d}) rotate(${-1.2*d}deg)`;
   S.after.forEach((a,i)=>{E.rise(L.big[i],t,a.t,.5,44,a.out);E.sweep(L.big[i],t,a.t+.3);});
   if(L.src)L.src.style.opacity=E.eo(E.lin(t,S.dimAt+.3,S.dimAt+.8));
 }};
