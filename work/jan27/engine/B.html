@@ -18,7 +18,7 @@ window.FORMAT={build(s){S=s;s.stripInk='#FFF6EA';
   L.card=E.el('div');L.card.id='card';
   const nt=E.el('div','',null,s.title,L.card);nt.id='nt';nt.style.whiteSpace='nowrap';E.fit(nt,674,34);E.el('div','',null,s.date||'Sunday',L.card).id='nd';
   L.items=s.items.map((it,i)=>{const e=E.el('div','nl',`top:${180+i*79*(it.rows||1)+ (s.items.slice(0,i).reduce((a,b)=>a+((b.rows||1)-1)*79,0))-((it.rows||1)-1)*79*i}px`,'',L.card);return e;});
-  let y=0;L.items.forEach((e,i)=>{e.style.top=(186+y)+'px';y+=92*(s.items[i].rows||1);});
+  let y=0;L.items.forEach((e,i)=>{e.style.top=(186+y)+'px';e.textContent=s.items[i].text;const h=Math.max(92,Math.ceil(e.offsetHeight/70)*70+22);e.textContent='';y+=h;});
   L.big=s.after.map(a=>E.el('div','big '+(a.cls||''),`top:${a.y}px`,E.rich(a.text)));
   if(s.source){L.src=E.el('div');L.src.id='src';L.src.textContent=s.source;}
 },seek(t){

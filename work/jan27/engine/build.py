@@ -16,12 +16,15 @@ norm = lambda s: re.sub(r"[^a-z0-9']", '', s.lower())
 def at(ref):
     m = re.match(r"@([^#>+]+?)(?:#(\d+))?(>)?([+-]\d*\.?\d+)?$", ref)
     phrase, nth, endf, off = m.group(1).split(), int(m.group(2) or 1), m.group(3), float(m.group(4) or 0)
-    seq = [norm(p) for p in phrase]; k = 0
-    for i in range(len(words) - len(seq) + 1):
-        if all(norm(words[i + j]['text']).startswith(seq[j]) for j in range(len(seq))):
-            k += 1
-            if k == nth:
-                return round((words[i + len(seq) - 1]['end'] if endf else words[i]['start']) + off, 3)
+    seq = [norm(p) for p in phrase]
+    # whole-word match first ('for' must not hit 'forty'); prefix match only as a fallback
+    for test in (lambda w, p: w == p, lambda w, p: w.startswith(p)):
+        k = 0
+        for i in range(len(words) - len(seq) + 1):
+            if all(test(norm(words[i + j]['text']), seq[j]) for j in range(len(seq))):
+                k += 1
+                if k == nth:
+                    return round((words[i + len(seq) - 1]['end'] if endf else words[i]['start']) + off, 3)
     raise SystemExit(f'{vid}: phrase not found: {ref}')
 def resolve(o):
     if isinstance(o, dict): return {k: resolve(v) for k, v in o.items()}

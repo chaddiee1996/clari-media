@@ -9,7 +9,8 @@ body{background:#EEF1E7}
 .tile.w{width:768px}
 .tile .ck{position:absolute;right:22px;top:22px;width:46px;height:46px;border-radius:50%;background:#2E7D5B;display:flex;align-items:center;justify-content:center}
 .tile .fill{position:absolute;left:0;top:0;bottom:0;border-radius:30px;background:rgba(232,121,160,.28);transform-origin:left}
-.tile .val{position:absolute;right:30px;font:800 54px/1 Fraunces;color:#B8457A}
+.tile .val{position:absolute;right:92px;font:800 54px/1 Fraunces;color:#B8457A}
+.tile .val ~ .ck{top:52px}
 .tile span{position:relative}
 .rv{position:absolute;left:120px;width:768px;font:600 italic 66px/1.12 Fraunces;color:#1F2B24}
 .rv.small{font:600 44px/1.25 Figtree;color:#4A5A50}
@@ -26,6 +27,7 @@ window.FORMAT={build(s){S=s;
   L.tiles=s.tiles.map((x,i)=>{const c=cols===1?0:i%cols,r=cols===1?i:Math.floor(i/cols);
     return E.el('div','tile'+(cols===1?' w':''),`left:${120+c*396}px;top:${top+r*gap}px`,`<div class="fill" style="width:${x.value||0}%;transform:scaleX(0)"></div><span>${x.text}</span>${x.value!=null?`<div class="val" style="opacity:0">${x.value}%</div>`:''}<div class="ck" style="opacity:0">${CK}</div>`);});
   L.rv=s.reveal.map(r=>E.el('div','rv '+(r.cls||''),`top:${r.y}px`,E.rich(r.text)));
+  L.rv.forEach((el,i)=>{if(!i)return;const p=L.rv[i-1];const b=p.offsetTop+p.offsetHeight+22;if(el.offsetTop<b)el.style.top=b+'px';});
   if(s.cta)L.cta=E.el('div','cta',`top:${s.cta.y}px`,s.cta.text);
   if(s.source){L.src=E.el('div');L.src.id='src';L.src.textContent=s.source;}
 },seek(t){
