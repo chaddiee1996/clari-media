@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fraunces;font-weight:700;src:url(fonts/Fraunces_700Bold.ttf)}
+@font-face{font-family:Fraunces;font-weight:600;font-style:italic;src:url(fonts/Fraunces_600SemiBold_Italic.ttf)}
+@font-face{font-family:Figtree;font-weight:800;src:url(fonts/Figtree_800ExtraBold.ttf)}
+@font-face{font-family:Figtree;font-weight:600;src:url(fonts/Figtree_600SemiBold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden}
+#s{position:absolute;inset:0;overflow:hidden}
+.a{position:absolute}
+.hl{background:linear-gradient(transparent 60%,rgba(232,121,160,.45) 60%)}
+</style></head><body><div id="s"></div><script>
+const S=window.STORY, s=document.getElementById('s');
+const pal={q:['radial-gradient(80% 50% at 70% 20%,#5A2A8C 0%,#2A1046 55%,#170A2B 100%)','#FFF6EA','#F7B8CF'],w:['linear-gradient(170deg,#F6F0E7 0%,#EADCF5 100%)','#24103A','#B8457A']}[S.kind];
+s.style.background=pal[0];
+const el=(css,h)=>{const e=document.createElement('div');e.className='a';e.style.cssText=css;e.innerHTML=h;s.appendChild(e);return e;};
+el(`left:96px;top:250px;display:flex;align-items:center;gap:12px;font:700 44px/1 Fraunces;color:${pal[1]}`,`<img src="assets/mark.svg" style="width:84px;height:84px;margin:-12px -6px -12px -14px">Clari`);
+if(S.kind==='q'){
+  el(`left:96px;top:520px;width:888px;font:800 34px/1 Figtree;letter-spacing:.14em;text-transform:uppercase;color:${pal[2]}`,'Tell us');
+  el(`left:96px;top:590px;width:888px;font:700 128px/1.02 Fraunces;letter-spacing:-.02em;color:${pal[1]}`,S.text.replace(/\*([^*]+)\*/g,'<span class="hl">$1</span>'));
+  el(`left:96px;top:1330px;padding:26px 40px;border-radius:60px;background:#FFF6EA;color:#2A1046;font:800 44px/1 Figtree`,'Reply to this story');
+  el(`left:96px;top:1440px;width:888px;font:600 34px/1.3 Figtree;color:${pal[1]};opacity:.7`,'Your reply comes to us as a message, not to your followers.');
+} else {
+  el(`left:96px;top:520px;font:600 italic 64px/1 Fraunces;color:${pal[2]}`,'This week on Clari');
+  el(`left:96px;top:620px;width:888px;font:700 140px/1.0 Fraunces;letter-spacing:-.025em;color:${pal[1]}`,S.text.replace(/\*([^*]+)\*/g,'<span class="hl">$1</span>'));
+  el(`left:96px;top:1100px;width:888px;font:600 46px/1.35 Figtree;color:${pal[1]}`,S.sub);
+  el(`left:96px;top:1400px;padding:24px 38px;border-radius:60px;background:#24103A;color:#FFF6EA;font:800 42px/1 Figtree`,'New every day at 6:30pm UK');
+}
+window.ready=Promise.all(['700 40px Fraunces','italic 600 40px Fraunces','800 40px Figtree','600 40px Figtree'].map(f=>document.fonts.load(f)));
+</script></body></html>

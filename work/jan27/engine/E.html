@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="core.js"></script>
+<style>
+body{background:#C9A98A}
+#desk{position:absolute;inset:-40px;background:
+ radial-gradient(80% 60% at 30% 20%,rgba(255,236,210,.45),transparent 70%),
+ repeating-linear-gradient(92deg,rgba(90,55,30,.07) 0 3px,transparent 3px 41px),
+ repeating-linear-gradient(88deg,rgba(255,240,220,.05) 0 2px,transparent 2px 23px),
+ linear-gradient(170deg,#D6B696 0%,#C49F7D 55%,#B48E6C 100%)}
+.card{position:absolute;left:120px;width:768px;border-radius:12px;background:#FFFDF7;box-shadow:0 26px 50px -24px rgba(60,30,10,.65),0 2px 0 rgba(0,0,0,.05);overflow:hidden}
+.card:before{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background:repeating-linear-gradient(180deg,transparent 0 63px,rgba(80,120,190,.20) 63px 65px);background-position:0 30px}
+.card .rule{position:absolute;left:0;right:0;top:92px;height:3px;background:rgba(224,98,143,.55)}
+.card .num{position:absolute;left:40px;top:14px;font:800 64px/1 Fraunces;color:#D0507F}
+.card .txt{position:absolute;left:40px;right:40px;top:108px;font:700 84px/.98 Caveat;color:#1F2A55}
+.card.title .txt{top:40px;font-size:84px}
+.ul{position:absolute;height:10px;border-radius:6px;background:#D0507F;opacity:.85;transform-origin:left}
+.close{position:absolute;left:120px;width:768px;font:700 88px/1 Caveat;color:#1F2A55;padding:28px 40px;background:#FFFDF7;border-radius:12px;box-shadow:0 26px 50px -24px rgba(60,30,10,.65);z-index:8}
+</style></head><body><div id="stage"><div id="desk"></div></div>
+<script>
+let S,L={};
+window.FORMAT={build(s){S=s;s.capBg='rgba(31,42,85,.92)';
+  L.title=E.el('div','card title',`top:${s.titleY||410}px;height:${s.titleH||230}px`,`<div class="txt">${s.title}</div>`);
+  const tx=L.title.querySelector('.txt');L.ul=E.el('div','ul',`left:160px;top:${(s.titleY||410)+tx.offsetTop+tx.offsetHeight+2}px;width:${s.ulW||420}px`);L.title.style.height=(tx.offsetTop+tx.offsetHeight+44)+'px';
+  L.cards=s.cards.map((c,i)=>E.el('div','card',`top:${s.cardTop||640}px;height:${c.h||300}px`,`<div class="rule"></div><div class="num">${c.n||''}</div><div class="txt">${c.text}</div>`));
+  L.close=s.close?E.el('div','close',`top:${s.close.y}px`,s.close.text):null;
+},seek(t){
+  const ts=E.eoq(E.lin(t,0,.55));E.set(L.title,{y:24*(1-ts),r:-1.5,o:1});
+  const to=E.eio(E.lin(t,S.titleOut,S.titleOut+.5));if(to>0)E.set(L.title,{y:-40*to,r:-1.5-2*to,s:1-.08*to,o:1-to});
+  L.ul.style.transform=`scaleX(${E.eo(E.lin(t,S.ulAt||.35,(S.ulAt||.35)+.5))})`;L.ul.style.opacity=.85*(1-to);
+  // cards slide in from the right, each new card lands on top; older cards drift up and shrink into a stack
+  S.cards.forEach((c,i)=>{const p=E.eoq(E.lin(t,c.t,c.t+.55));const next=S.cards.filter((d,j)=>j>i&&t>=d.t).length;
+    const rot=[2.2,-1.6,1.4,-2.4,1.8][i%5];
+    const el=L.cards[i];el.style.zIndex=2+i;
+    E.set(el,{x:900*(1-p),y:-34*next,r:rot*(.4+.6*p),s:1-.035*next,o:p>0?1-.18*Math.min(next,3):0});});
+  if(L.close){const p=E.eoq(E.lin(t,S.close.t,S.close.t+.5));E.set(L.close,{y:40*(1-p),r:-1,o:p});}
+}};
+</script></body></html>

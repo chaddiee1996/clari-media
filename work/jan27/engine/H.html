@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="core.js"></script>
+<style>
+body{background:#1C2140}
+#bg{position:absolute;inset:0;background:radial-gradient(70% 50% at 50% 35%,#2A3160 0%,#1C2140 60%,#141832 100%)}
+#q{position:absolute;left:120px;top:420px;width:768px;padding:54px 50px 58px;border-radius:18px;background:#F7F2E8;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);transform-origin:50% 50%}
+#q .qm{position:absolute;left:34px;top:-30px;font:800 170px/1 Fraunces;color:#D2475A}
+#q .qt{font:600 italic 76px/1.1 Fraunces;color:#1C2140}
+#q .who{margin-top:24px;font:700 30px/1 Figtree;letter-spacing:.14em;text-transform:uppercase;color:#8A8296}
+#stamp{position:absolute;left:0;top:0;padding:18px 34px;border:9px solid #D2475A;border-radius:18px;font:800 62px/1 Figtree;letter-spacing:.04em;color:#D2475A;text-transform:uppercase;white-space:nowrap;mix-blend-mode:multiply;transform-origin:50% 50%}
+.ev{position:absolute;left:120px;width:768px;padding:38px 42px;border-radius:24px;background:#FFFFFF;box-shadow:0 26px 50px -24px rgba(0,0,0,.65);font:700 54px/1.16 Figtree;color:#1C2140}
+.ev small{display:block;margin-top:16px;font:700 30px/1 Figtree;letter-spacing:.12em;text-transform:uppercase;color:#2F6F73}
+.close{position:absolute;left:120px;width:768px;font:600 italic 72px/1.1 Fraunces;color:#FFF6EA}
+</style></head><body><div id="stage"><div id="bg"></div></div>
+<script>
+let S,L={};
+window.FORMAT={build(s){S=s;s.stripInk='#FFF6EA';s.capBg='rgba(247,242,232,.95)';s.capInk='#1C2140';
+  L.q=E.el('div','',`top:${s.qY||420}px`,`<div class="qm">“</div><div class="qt">${s.quote}</div>${s.who?`<div class="who">${s.who}</div>`:''}`);L.q.id='q';
+  L.st=E.el('div','',null,s.stamp,L.q);L.st.id='stamp';
+  L.ev=s.evidence.map(e=>E.el('div','ev',`top:${e.y}px`,`${e.text}${e.src?`<small>${e.src}</small>`:''}`));
+  L.close=(s.close||[]).map(c=>E.el('div','close',`top:${c.y}px`,E.rich(c.text)));
+  // stamp sits over the quote card's lower right, rotated
+  L.st.style.left=(s.stampX??300)+'px';L.st.style.top=(s.stampY??(L.q.offsetHeight-90))+'px';
+},seek(t){
+  const qs=E.eoq(E.lin(t,0,.6));const shake=Math.sin(t*60)*6*Math.max(0,1-E.lin(t,S.stampAt,S.stampAt+.25))*(t>S.stampAt?1:0);
+  const qo=S.qOut?E.eio(E.lin(t,S.qOut,S.qOut+.4)):0;
+  E.set(L.q,{x:shake,y:24*(1-qs)-80*qo,r:-1.2,s:1-.06*qo,o:1-qo});
+  const sp=E.lin(t,S.stampAt-.12,S.stampAt);const land=E.eoq(E.lin(t,S.stampAt,S.stampAt+.18));
+  L.st.style.opacity=sp>0?1:0;L.st.style.transform=`rotate(-9deg) scale(${t<S.stampAt?1.9-.9*sp:1+.06*(1-land)})`;
+  S.evidence.forEach((e,i)=>{const p=E.eoq(E.lin(t,e.t,e.t+.5));const o=e.out?E.eio(E.lin(t,e.out,e.out+.3)):0;E.set(L.ev[i],{y:120*(1-p)-30*o,r:[-1.2,1,-.6,1.4][i%4]*p,o:(p>0?1:0)*(1-o)});});
+  (S.close||[]).forEach((c,i)=>{E.rise(L.close[i],t,c.t,.5,36);E.sweep(L.close[i],t,c.t+.3);});
+}};
+</script></body></html>

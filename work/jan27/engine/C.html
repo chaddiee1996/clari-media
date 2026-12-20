@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="core.js"></script>
+<style>
+body{background:#F6F0E7}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 38%,#F8F3EB 55%,#EADFCF 100%)}
+#grain{position:absolute;inset:0;opacity:.5;mix-blend-mode:multiply}
+.hook{position:absolute;left:120px;width:768px;font:700 108px/1.04 Fraunces;color:#24103A;letter-spacing:-.02em}
+.kick{position:absolute;left:120px;top:420px;font:700 34px/1 Figtree;letter-spacing:.14em;text-transform:uppercase;color:#6B3FA0}
+#num{position:absolute;left:108px;top:452px;font:800 270px/1 Fraunces;color:#24103A;letter-spacing:-.04em;white-space:nowrap}
+#num small{font-size:170px;letter-spacing:0}
+.sub{position:absolute;left:120px;width:768px;font:600 italic 56px/1.12 Fraunces;color:#D0507F}
+#gfx{position:absolute;left:120px;top:890px;width:768px;height:220px}
+.dot{position:absolute;border-radius:50%}
+.close{position:absolute;left:120px;width:768px;font:700 92px/1.06 Fraunces;color:#24103A;letter-spacing:-.015em}
+.close.p{font:600 italic 72px/1.12 Fraunces;color:#D0507F}
+#src{position:absolute;left:120px;top:1086px;width:768px;font:600 36px/1.25 Figtree;color:#7A6A8C}
+</style></head><body><div id="stage"><div id="bg"></div><svg id="grain" width="1080" height="1920"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .25  0 0 0 .2 0"/></filter><rect width="1080" height="1920" filter="url(#n)"/></svg></div>
+<script>
+let S,L={};
+window.FORMAT={build(s){S=s;
+  L.hook=s.hook.map(h=>E.el('div','hook',`top:${h.y}px;${h.size?'font-size:'+h.size+'px':''}`,E.rich(h.text)));
+  L.kick=E.el('div','kick',null,s.kicker);
+  L.num=E.el('div');L.num.id='num';
+  L.sub=s.sub.map(x=>E.el('div','sub',`top:${x.y}px`,E.rich(x.text)));
+  L.g=E.el('div');L.g.id='gfx';L.dots=[];
+  const G=s.graphic;
+  if(G.type==='dots'){for(let i=0;i<100;i++){const c=i%20,r=Math.floor(i/20);L.dots.push(E.el('div','dot',`left:${c*38.4+6}px;top:${r*38.4+6}px;width:26px;height:26px`,'',L.g));}}
+  else{for(let i=0;i<10;i++){L.dots.push(E.el('div','dot',`left:${i*76.8+4}px;top:40px;width:62px;height:62px`,'',L.g));}}
+  L.close=s.close.map(c=>E.el('div','close '+(c.cls||''),`top:${c.y}px`,E.rich(c.text)));
+  if(s.source){L.src=E.el('div');L.src.id='src';L.src.innerHTML=s.source;}
+},seek(t){
+  const ho=E.eio(E.lin(t,S.hookOut,S.hookOut+.4));
+  L.hook.forEach((h,i)=>{const a=i===0?1:E.eoq(E.lin(t,S.hook[i].t,S.hook[i].t+.45));const settle=i===0?E.eoq(E.lin(t,0,.6)):1;E.set(h,{y:(i===0?20*(1-settle):36*(1-a))-60*ho,o:a*(1-ho)});E.sweep(h,t,(S.hook[i].t||0)+.25);});
+  const N=S.number, mid=S.midOut||S.close[0].t;
+  const mo=E.eio(E.lin(t,mid-.2,mid+.2));
+  const ka=E.eoq(E.lin(t,S.kickAt,S.kickAt+.4));E.set(L.kick,{y:20*(1-ka),o:ka*(1-mo)});
+  const na=E.eoq(E.lin(t,N.t0,N.t0+.5));const v=N.from+(N.value-N.from)*E.eo(E.lin(t,N.t0,N.t1));
+  L.num.innerHTML=(N.prefix||'')+(N.decimals?v.toFixed(N.decimals):Math.round(v).toLocaleString('en-GB'))+`<small>${N.suffix||''}</small>`;
+  E.set(L.num,{y:60*(1-na)-50*mo,s:.92+.08*E.back(E.clamp(na)),o:na*(1-mo)});L.num.style.transformOrigin='0 60%';
+  S.sub.forEach((x,i)=>{E.rise(L.sub[i],t,x.t,.45,30,mid-.2);E.sweep(L.sub[i],t,x.t+.3);});
+  const G=S.graphic;const ga=E.lin(t,G.t,G.t+.8), gf=G.fillT;
+  L.dots.forEach((d,i)=>{const c=G.type==='dots'?i%20:i, r=G.type==='dots'?Math.floor(i/20):0;
+    const ap=E.eoq(E.lin(t,G.t+(c+r)*0.03,G.t+.45+(c+r)*0.03));
+    const fill=i<G.filled?E.lin(t,gf+(c*0.03+r*0.05),gf+.2+(c*0.03+r*0.05)):0;
+    const wave=.12*Math.max(0,Math.sin(t*5.2-(c*.32+r*.5)))*E.lin(t,G.t+1,G.t+1.4);
+    d.style.transform=`scale(${(.2+.8*ap)*(1+.35*Math.sin(Math.PI*fill)+wave)})`;d.style.opacity=ap*(1-mo);
+    d.style.background=fill>0?`rgba(208,80,127,${.25+.75*fill})`:'transparent';d.style.border=fill>.5?'0':'3px solid #BBA6D6';});
+  L.g.style.transform=`translateY(${-40*mo}px)`;
+  S.close.forEach((c,i)=>{E.rise(L.close[i],t,c.t,.5,40);E.sweep(L.close[i],t,c.t+.35);});
+  if(L.src)L.src.style.opacity=E.eo(E.lin(t,N.t0,N.t0+.5))*(1-mo);
+  document.getElementById('stage').style.transform=`scale(${1+.02*E.lin(t,0,S.endAt)})`;
+}};
+</script></body></html>

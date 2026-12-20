@@ -1,0 +1,1235 @@
+{
+ "V1": {
+  "format": "A",
+  "file": "2026-12-28-v01-awake-at-3am",
+  "label": "UK",
+  "bed": "bed-A",
+  "clock": "3:07",
+  "pre": "why am I awake at 3am ev",
+  "query": "why am I awake at 3am every night",
+  "typeEnd": 2.0,
+  "sugg": [
+   "…every night at 42",
+   "…and boiling hot",
+   "…and angry about nothing"
+  ],
+  "suggAt": 2.25,
+  "clearAt": 4.6,
+  "lines": [
+   {
+    "t": 4.85,
+    "text": "You’re not the only one *searching this.*",
+    "y": 470,
+    "out": 6.65
+   },
+   {
+    "t": 6.9,
+    "text": "*Sleep problems* are on the NHS perimenopause symptom list.",
+    "y": 470
+   },
+   {
+    "t": 8.6,
+    "text": "Note the nights. Show your doctor.",
+    "cls": "note"
+   }
+  ],
+  "source": "Source: NHS symptom list.",
+  "srcAt": 6.9,
+  "endAt": 10.6
+ },
+ "V3": {
+  "format": "B",
+  "file": "2026-12-30-v03-furious-today",
+  "label": "158 countries",
+  "bed": "bed-B",
+  "title": "Things that made me furious today",
+  "date": "Wednesday",
+  "items": [
+   {
+    "text": "1. The way he breathed.",
+    "pre": "1. The way he br",
+    "t0": 0,
+    "t1": 1.1
+   },
+   {
+    "text": "2. A spoon.",
+    "t0": 1.6,
+    "t1": 2.2
+   },
+   {
+    "text": "3. The spoon again.",
+    "t0": 2.7,
+    "t1": 3.6
+   },
+   {
+    "text": "4. Everything, by 4pm.",
+    "t0": 4.1,
+    "t1": 5.0
+   }
+  ],
+  "dimAt": 5.6,
+  "after": [
+   {
+    "t": 5.9,
+    "y": 520,
+    "text": "*80%* of women over 35 reported irritability."
+   },
+   {
+    "t": 8.2,
+    "y": 900,
+    "cls": "y",
+    "text": "Not just you. Worth a note."
+   }
+  ],
+  "source": "Mayo Clinic and Flo study, 2026.",
+  "endAt": 10.8
+ },
+ "V4": {
+  "format": "E",
+  "file": "2026-12-31-v04-bring-this",
+  "label": "UK and US",
+  "bed": "bed-E",
+  "vo": true,
+  "title": "Appointments are short. Bring this.",
+  "titleOut": "@One-0.25",
+  "ulAt": 0.4,
+  "ulW": 470,
+  "cardTop": 560,
+  "cards": [
+   {
+    "n": "1",
+    "text": "What changed, and when.",
+    "t": "@One",
+    "h": 280
+   },
+   {
+    "n": "2",
+    "text": "How often, and how bad.",
+    "t": "@Two",
+    "h": 280
+   },
+   {
+    "n": "3",
+    "text": "Your period dates.",
+    "t": "@Three",
+    "h": 280
+   },
+   {
+    "n": "4",
+    "text": "What you’ve already tried.",
+    "t": "@Four",
+    "h": 280
+   },
+   {
+    "n": "5",
+    "text": "What you want from today.",
+    "t": "@Five",
+    "h": 280
+   }
+  ],
+  "close": {
+   "t": "@A doctor",
+   "y": 900,
+   "text": "Specifics get you further."
+  }
+ },
+ "V5": {
+  "format": "F",
+  "file": "2027-01-01-v05-skip-the-resolutions",
+  "label": "",
+  "bed": "bed-F",
+  "stopwatch": true,
+  "rec": {
+   "dir": "/home/claude/build/rec_checkin",
+   "frames": 215,
+   "t0": 0.9,
+   "end": 214,
+   "taps": [
+    [
+     26,
+     103.25,
+     414.5
+    ],
+    [
+     35,
+     69.44,
+     216.5
+    ],
+    [
+     45,
+     289.75,
+     457.5
+    ],
+    [
+     69,
+     103.25,
+     391.5
+    ],
+    [
+     91,
+     103.25,
+     391.5
+    ],
+    [
+     124,
+     78.8,
+     282
+    ],
+    [
+     133,
+     309.49,
+     282
+    ],
+    [
+     165,
+     213.5,
+     686
+    ]
+   ]
+  },
+  "heads": [
+   {
+    "text": "Skip *the resolutions.*",
+    "y": 392,
+    "out": 2.3
+   },
+   {
+    "t": 2.5,
+    "y": 392,
+    "text": "One check-in a day.",
+    "out": 5.6
+   },
+   {
+    "t": 5.8,
+    "y": 392,
+    "text": "Sleep. Mood. *Symptoms.*",
+    "out": 8.3
+   },
+   {
+    "t": 8.5,
+    "y": 392,
+    "text": "By February, you have a *record to show your doctor.*"
+   }
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "s": 1,
+    "y": 0
+   },
+   {
+    "t": 1.2,
+    "s": 1,
+    "y": 0
+   },
+   {
+    "t": 2.0,
+    "s": 1.12,
+    "y": 70
+   },
+   {
+    "t": 8.0,
+    "s": 1.12,
+    "y": 70
+   },
+   {
+    "t": 8.7,
+    "s": 0.9,
+    "y": 200
+   }
+  ],
+  "tagOut": 8.2,
+  "endAt": 10.9
+ },
+ "V6": {
+  "format": "D",
+  "file": "2027-01-02-v06-same-symptom-two-names",
+  "label": "UK and US",
+  "bed": "bed-D",
+  "vo": true,
+  "hook": {
+   "text": "Same symptom. *Two names.*",
+   "y": 392
+  },
+  "hookOut": "@Hot#1-0.45",
+  "hdrAt": "@Hot#1-0.1",
+  "hdrY": 420,
+  "rowTop": 610,
+  "rowH": 140,
+  "rowSize": 44,
+  "rows": [
+   {
+    "t": "@Hot#1+0.1",
+    "tr": "@hot#2",
+    "l": "Hot flush",
+    "r": "Hot flash"
+   },
+   {
+    "t": "@G",
+    "tr": "@primary",
+    "l": "GP",
+    "r": "Primary care doctor"
+   },
+   {
+    "t": "@H",
+    "tr": "@hormone",
+    "l": "HRT",
+    "r": "Hormone therapy"
+   },
+   {
+    "t": "@Chemist",
+    "tr": "@pharmacy",
+    "l": "Chemist",
+    "r": "Pharmacy"
+   }
+  ],
+  "rowsOut": "@Whatever-0.3",
+  "close": [
+   {
+    "t": "@Whatever",
+    "y": 430,
+    "cls": "band",
+    "text": "Whatever you call it, it counts."
+   },
+   {
+    "t": "@What do",
+    "y": 680,
+    "text": "What do you call it *where you live?*"
+   }
+  ]
+ },
+ "V7": {
+  "format": "G",
+  "file": "2027-01-03-v07-how-many-of-these-6",
+  "label": "UK",
+  "bed": "bed-G",
+  "head": "How many of these *6* did you know?",
+  "timer": [
+   0.5,
+   6.0
+  ],
+  "revealAt": 6.1,
+  "hdOut": 7.3,
+  "tiles": [
+   {
+    "text": "Sensitive teeth"
+   },
+   {
+    "text": "Painful gums"
+   },
+   {
+    "text": "Palpitations"
+   },
+   {
+    "text": "More UTIs"
+   },
+   {
+    "text": "Dry, itchy skin"
+   },
+   {
+    "text": "Worse headaches"
+   }
+  ],
+  "reveal": [
+   {
+    "t": 7.5,
+    "y": 392,
+    "text": "All 6 are on the *NHS symptom list.*"
+   }
+  ],
+  "endAt": 11.0,
+  "cta": {
+   "t": 8.6,
+   "y": 600,
+   "text": "Comment your number out of 6."
+  }
+ },
+ "V8": {
+  "format": "C",
+  "file": "2027-01-04-v08-training-gap",
+  "label": "US",
+  "bed": "bed-C",
+  "vo": true,
+  "hook": [
+   {
+    "text": "Why your doctor may not have *the answer.*",
+    "y": 400,
+    "t": 0
+   }
+  ],
+  "hookOut": "@In#1-0.25",
+  "kicker": "US OB-GYN training programs",
+  "kickAt": "@In#1",
+  "number": {
+   "value": 31,
+   "suffix": "%",
+   "from": 0,
+   "t0": "@In#1",
+   "t1": "@percent"
+  },
+  "sub": [
+   {
+    "t": "@training#1",
+    "y": 735,
+    "text": "had a menopause curriculum."
+   }
+  ],
+  "graphic": {
+   "type": "dots",
+   "filled": 31,
+   "t": "@In#1+0.3",
+   "fillT": "@thirty-one"
+  },
+  "close": [
+   {
+    "t": "@That's",
+    "y": 420,
+    "text": "A training gap. *Not a you problem.*"
+   },
+   {
+    "t": "@So",
+    "y": 760,
+    "cls": "p",
+    "text": "Bring your own record."
+   }
+  ],
+  "source": "Menopause Society survey, 2023."
+ },
+ "V9": {
+  "format": "B",
+  "file": "2027-01-05-v09-things-i-blamed-first",
+  "label": "US",
+  "bed": "bed-B",
+  "title": "Things I blamed first",
+  "date": "Tuesday",
+  "items": [
+   {
+    "text": "Work.",
+    "pre": "Wo",
+    "t0": 0,
+    "t1": 0.5
+   },
+   {
+    "text": "The kids.",
+    "t0": 0.9,
+    "t1": 1.5
+   },
+   {
+    "text": "My mattress.",
+    "t0": 1.9,
+    "t1": 2.7
+   },
+   {
+    "text": "Too much coffee.",
+    "t0": 3.1,
+    "t1": 4.0
+   },
+   {
+    "text": "Getting older.",
+    "t0": 4.4,
+    "t1": 5.2
+   }
+  ],
+  "dimAt": 5.8,
+  "after": [
+   {
+    "t": 6.1,
+    "y": 500,
+    "text": "About *1 in 3* midlife women in a US study weren’t sure if perimenopause had started."
+   },
+   {
+    "t": 9.0,
+    "y": 1010,
+    "cls": "y",
+    "text": "Not sure? Start noticing."
+   }
+  ],
+  "source": "The Menopause Society, 2026.",
+  "endAt": 11.6
+ },
+ "V10": {
+  "format": "E",
+  "file": "2027-01-06-v10-first-30-seconds",
+  "label": "UK and US",
+  "bed": "bed-E",
+  "vo": true,
+  "title": "Say this in the first 30 seconds.",
+  "titleOut": "@I've#1-0.25",
+  "ulW": 520,
+  "cardTop": 560,
+  "cards": [
+   {
+    "n": "1",
+    "text": "“I’ve noticed changes over the last few months.”",
+    "t": "@I've#1",
+    "h": 300
+   },
+   {
+    "n": "2",
+    "text": "“I’ve kept a record, and here it is.”",
+    "t": "@I've#2",
+    "h": 300
+   },
+   {
+    "n": "3",
+    "text": "“I’d like to talk about whether this could be perimenopause, and what my options are.”",
+    "t": "@I'd",
+    "h": 380
+   }
+  ],
+  "close": {
+   "t": "@Then",
+   "y": 980,
+   "text": "Then stop. Hand it over."
+  }
+ },
+ "V11": {
+  "format": "H",
+  "file": "2027-01-07-v11-your-bloods-are-normal",
+  "label": "UK and US",
+  "bed": "bed-H",
+  "vo": true,
+  "quote": "Your bloods are normal, so it’s not perimenopause.",
+  "stamp": "Not how it’s diagnosed",
+  "stampAt": "@That's",
+  "stampX": 200,
+  "qOut": "@The#1-0.25",
+  "evidence": [
+   {
+    "t": "@The#1",
+    "y": 480,
+    "text": "There’s no routine test for perimenopause.",
+    "src": "NHS · UK",
+    "out": "@U#2-0.25"
+   },
+   {
+    "t": "@Over",
+    "y": 780,
+    "text": "Over 45: diagnosed on symptoms.",
+    "src": "NICE guideline NG23 · UK",
+    "out": "@U#2-0.25"
+   },
+   {
+    "t": "@U#2",
+    "y": 480,
+    "text": "Blood tests aren’t usually needed.",
+    "src": "US Office on Women’s Health · US"
+   },
+   {
+    "t": "@Under",
+    "y": 780,
+    "text": "Under 45: your doctor may still test.",
+    "src": "NICE guideline NG23 · UK"
+   }
+  ]
+ },
+ "V12": {
+  "format": "A",
+  "file": "2027-01-08-v12-is-41-too-young",
+  "label": "UK and US",
+  "bed": "bed-A",
+  "clock": "41",
+  "pre": "is 41 too young for peri",
+  "query": "is 41 too young for perimenopause",
+  "typeEnd": 1.9,
+  "sugg": [
+   "is 38 too young…",
+   "is 36 too young…",
+   "is 44 too young…"
+  ],
+  "suggAt": 2.2,
+  "clearAt": 4.5,
+  "lines": [
+   {
+    "t": 4.8,
+    "y": 470,
+    "text": "*US:* it usually starts in the mid to late 40s.",
+    "out": 8.5
+   },
+   {
+    "t": 5.6,
+    "cls": "small",
+    "text": "Some women notice changes in their mid to late 30s.",
+    "out": 8.5
+   },
+   {
+    "t": 6.8,
+    "text": "*UK:* menopause is usually between 45 and 55. Perimenopause comes before it.",
+    "cls": "small",
+    "out": 8.5
+   },
+   {
+    "t": 8.8,
+    "y": 470,
+    "text": "If something has changed, *note when.*"
+   }
+  ],
+  "source": "US Office on Women’s Health. NHS.",
+  "srcAt": 4.8,
+  "endAt": 11.0
+ },
+ "V13": {
+  "format": "F",
+  "file": "2027-01-09-v13-one-page",
+  "label": "",
+  "bed": "bed-F",
+  "rec": {
+   "dir": "/home/claude/build/rec_summary",
+   "frames": 158,
+   "t0": 0.8,
+   "end": 112,
+   "taps": []
+  },
+  "heads": [
+   {
+    "text": "Weeks of symptoms. *One page.*",
+    "y": 392,
+    "out": 5.1
+   },
+   {
+    "t": 5.3,
+    "y": 392,
+    "text": "A summary for *your doctor.*",
+    "out": 7.6
+   },
+   {
+    "t": 7.8,
+    "y": 392,
+    "text": "Clari Pro builds it from *your check-ins.*"
+   }
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "s": 1,
+    "y": 0
+   }
+  ],
+  "endAt": 10.0
+ },
+ "V14": {
+  "format": "D",
+  "file": "2027-01-10-v14-two-hrt-changes",
+  "label": "UK and US",
+  "bed": "bed-D",
+  "vo": true,
+  "hook": {
+   "text": "Two changes most women *missed.*",
+   "y": 392
+  },
+  "hookOut": "@In#1-0.35",
+  "hdrAt": "@In#1-0.2",
+  "hdrY": 420,
+  "subs": [
+   "England only",
+   "United States"
+  ],
+  "rowTop": 640,
+  "rowH": 0,
+  "rowSize": 44,
+  "rows": [
+   {
+    "t": "@prepayment",
+    "tr": "@In#2",
+    "l": "HRT prepayment certificate: £19.80 for 12 months.",
+    "r": "The FDA has begun removing some boxed warnings from hormone therapy labels."
+   }
+  ],
+  "rowsOut": "@Questions-0.3",
+  "close": [
+   {
+    "t": "@Questions",
+    "y": 430,
+    "text": "Questions about *either?*"
+   },
+   {
+    "t": "@Ask",
+    "y": 620,
+    "cls": "band",
+    "text": "Ask your doctor or pharmacist."
+   }
+  ]
+ },
+ "V15": {
+  "format": "B",
+  "file": "2027-01-11-v15-words-i-lost",
+  "label": "UK",
+  "bed": "bed-B",
+  "title": "Words I lost in meetings this week",
+  "date": "Monday",
+  "items": [
+   {
+    "text": "1. Spreadsheet.",
+    "pre": "1. Spreads",
+    "t0": 0,
+    "t1": 0.7
+   },
+   {
+    "text": "2. The… thing.",
+    "t0": 1.2,
+    "t1": 2.2
+   },
+   {
+    "text": "3. My manager’s name.",
+    "t0": 2.7,
+    "t1": 3.7
+   }
+  ],
+  "dimAt": 4.4,
+  "after": [
+   {
+    "t": 4.7,
+    "y": 520,
+    "text": "*68%* of women in a UK survey reported brain fog."
+   },
+   {
+    "t": 7.2,
+    "y": 900,
+    "cls": "y",
+    "text": "It has a name. Note when it happens."
+   }
+  ],
+  "source": "Harper and others, Women’s Health, 2022.",
+  "endAt": 9.8
+ },
+ "V16": {
+  "format": "C",
+  "file": "2027-01-12-v16-missed-work",
+  "label": "US",
+  "bed": "bed-C",
+  "vo": true,
+  "hook": [
+   {
+    "text": "More than *1 in 10* missed work because of this.",
+    "y": 400,
+    "t": 0
+   }
+  ],
+  "hookOut": "@In#1-0.25",
+  "kicker": "Working women aged 45 to 60",
+  "kickAt": "@In#1",
+  "number": {
+   "value": 10.8,
+   "decimals": 1,
+   "suffix": "%",
+   "from": 0,
+   "t0": "@In#1",
+   "t1": "@percent"
+  },
+  "sub": [
+   {
+    "t": "@missed#2",
+    "y": 735,
+    "text": "missed work in a year."
+   }
+  ],
+  "graphic": {
+   "type": "dots",
+   "filled": 11,
+   "t": "@In#1+0.3",
+   "fillT": "@about"
+  },
+  "close": [
+   {
+    "t": "@It's",
+    "y": 420,
+    "text": "More common than *it looks.*"
+   }
+  ],
+  "source": "Mayo Clinic Proceedings, 2023. 4,440 women."
+ },
+ "V17": {
+  "format": "H",
+  "file": "2027-01-13-v17-big-company-thing",
+  "label": "UK",
+  "bed": "bed-H",
+  "vo": true,
+  "quote": "Menopause support? That’s a big company thing.",
+  "stamp": "Not in the UK",
+  "stampX": 330,
+  "stampAt": "@Not",
+  "qOut": "@The-0.25",
+  "evidence": [
+   {
+    "t": "@The",
+    "y": 480,
+    "text": "The Equality Act and health and safety law cover employers of every size.",
+    "src": "Acas · UK",
+    "out": "@And from-0.25"
+   },
+   {
+    "t": "@Bigger",
+    "y": 800,
+    "text": "Employers with 250 or more staff can publish menopause action plans now.",
+    "src": "GOV.UK · UK"
+   },
+   {
+    "t": "@And from",
+    "y": 480,
+    "text": "Due to be required from spring 2027, subject to new law.",
+    "src": "GOV.UK · UK"
+   }
+  ]
+ },
+ "V18": {
+  "format": "A",
+  "file": "2027-01-14-v18-alcohol-night-sweats",
+  "label": "UK",
+  "bed": "bed-A",
+  "pre": "does alcohol make night sw",
+  "query": "does alcohol make night sweats worse",
+  "typeEnd": 1.9,
+  "sugg": [
+   "…does coffee make them worse",
+   "…does spicy food",
+   "…why are some nights worse"
+  ],
+  "suggAt": 2.2,
+  "clearAt": 4.5,
+  "lines": [
+   {
+    "t": 4.8,
+    "y": 470,
+    "text": "The NHS lists *alcohol* as a possible trigger for hot flushes.",
+    "out": 8.1
+   },
+   {
+    "t": 6.2,
+    "cls": "small",
+    "text": "Also caffeine, spicy food, hot drinks and smoking.",
+    "out": 8.1
+   },
+   {
+    "t": 8.3,
+    "y": 470,
+    "text": "Triggers differ. *Note yours* for two weeks."
+   }
+  ],
+  "source": "Source: NHS hot flush tips.",
+  "srcAt": 4.8,
+  "endAt": 10.6
+ },
+ "V19": {
+  "format": "E",
+  "file": "2027-01-15-v19-three-questions",
+  "label": "UK and US",
+  "bed": "bed-E",
+  "vo": true,
+  "title": "3 questions before you leave the room.",
+  "titleOut": "@One-0.25",
+  "ulW": 540,
+  "cardTop": 560,
+  "cards": [
+   {
+    "n": "1",
+    "text": "What are my options, hormonal and non-hormonal?",
+    "t": "@One",
+    "h": 300
+   },
+   {
+    "n": "2",
+    "text": "What should I keep track of before we meet again?",
+    "t": "@Two",
+    "h": 300
+   },
+   {
+    "n": "3",
+    "text": "When should I come back if nothing changes?",
+    "t": "@Three",
+    "h": 300
+   }
+  ],
+  "close": {
+   "t": "@Write",
+   "y": 930,
+   "text": "Write the answers down."
+  }
+ },
+ "V20": {
+  "format": "G",
+  "file": "2027-01-16-v20-how-long-hot-flashes",
+  "label": "US",
+  "bed": "bed-G",
+  "head": "How long do hot flashes last? *Guess.*",
+  "timer": [
+   0.5,
+   5.5
+  ],
+  "revealAt": 5.7,
+  "revealStep": 0.15,
+  "hdOut": 5.9,
+  "tileTop": 780,
+  "tiles": [
+   {
+    "text": "1 year",
+    "ok": false,
+    "dim": true
+   },
+   {
+    "text": "2 years",
+    "ok": false,
+    "dim": true
+   },
+   {
+    "text": "4 years",
+    "ok": false,
+    "dim": true
+   },
+   {
+    "text": "7 years or more"
+   }
+  ],
+  "reveal": [
+   {
+    "t": 6.1,
+    "y": 392,
+    "text": "*7.4 years* was the median."
+   },
+   {
+    "t": 6.8,
+    "y": 490,
+    "cls": "small",
+    "text": "For US women with frequent hot flashes or night sweats. SWAN study, 2015."
+   }
+  ],
+  "cta": {
+   "t": 8.2,
+   "y": 1110,
+   "text": "Comment what you guessed."
+  },
+  "endAt": 10.6
+ },
+ "V21": {
+  "format": "F",
+  "file": "2027-01-17-v21-two-weeks-of-notes",
+  "label": "",
+  "bed": "bed-F",
+  "rec": {
+   "dir": "/home/claude/build/rec_insights",
+   "frames": 140,
+   "t0": 0.8,
+   "end": 42,
+   "speed": 0.45,
+   "taps": []
+  },
+  "heads": [
+   {
+    "text": "Two weeks of notes can *show this.*",
+    "y": 392,
+    "out": 5.6
+   },
+   {
+    "t": 5.8,
+    "y": 392,
+    "text": "Patterns you can *show your doctor.*"
+   }
+  ],
+  "cam": [
+   {
+    "t": 0,
+    "s": 1,
+    "y": 0
+   },
+   {
+    "t": 3.2,
+    "s": 1,
+    "y": 0
+   },
+   {
+    "t": 4.6,
+    "s": 1.22,
+    "y": -170
+   }
+  ],
+  "endAt": 8.8
+ },
+ "V22": {
+  "format": "H",
+  "file": "2027-01-18-v22-blue-monday",
+  "label": "UK and US",
+  "bed": "bed-H",
+  "vo": true,
+  "quote": "Today is the most depressing day of the year.",
+  "stamp": "Made up in 2005",
+  "stampAt": "@No.",
+  "stampX": 260,
+  "qOut": "@Low-0.3",
+  "evidence": [
+   {
+    "t": "@Blue",
+    "y": 860,
+    "text": "“Blue Monday” began as a travel company press release.",
+    "src": "Sky Travel, 2005",
+    "out": "@Low-0.3"
+   }
+  ],
+  "close": [
+   {
+    "t": "@Low",
+    "y": 430,
+    "text": "Low mood that keeps *coming back* is real."
+   },
+   {
+    "t": "@If",
+    "y": 700,
+    "text": "If that’s you, tell your doctor."
+   }
+  ]
+ },
+ "V23": {
+  "format": "C",
+  "file": "2027-01-19-v23-nobody-told-you",
+  "label": "UK",
+  "bed": "bed-C",
+  "vo": true,
+  "hook": [
+   {
+    "text": "Nobody told you.",
+    "y": 400,
+    "t": 0
+   },
+   {
+    "text": "*That’s the data.*",
+    "y": 520,
+    "t": "@That's"
+   }
+  ],
+  "hookOut": "@In#1-0.25",
+  "kicker": "UK survey of 947 women",
+  "kickAt": "@In#1",
+  "number": {
+   "value": 90,
+   "suffix": "%+",
+   "from": 0,
+   "t0": "@In#1+0.2",
+   "t1": "@percent"
+  },
+  "sub": [
+   {
+    "t": "@were",
+    "y": 735,
+    "text": "never taught it at school."
+   }
+  ],
+  "graphic": {
+   "type": "dots",
+   "filled": 90,
+   "t": "@In#1+0.4",
+   "fillT": "@ninety"
+  },
+  "close": [
+   {
+    "t": "@You didn't",
+    "y": 420,
+    "text": "You didn’t miss the lesson."
+   },
+   {
+    "t": "@For",
+    "y": 640,
+    "cls": "p",
+    "text": "For most women, *there wasn’t one.*"
+   }
+  ],
+  "source": "Harper and others, Women’s Health, 2022."
+ },
+ "V24": {
+  "format": "D",
+  "file": "2027-01-20-v24-who-to-book-with",
+  "label": "UK and US",
+  "bed": "bed-D",
+  "vo": true,
+  "hook": {
+   "text": "Who do you even *book with?*",
+   "y": 392
+  },
+  "hookOut": "@In#1-0.35",
+  "hdrAt": "@In#1-0.2",
+  "hdrY": 420,
+  "rowTop": 640,
+  "rowH": 210,
+  "rowSize": 40,
+  "rows": [
+   {
+    "t": "@start",
+    "tr": "@an O",
+    "l": "Start with your GP.",
+    "r": "An OB-GYN or primary care doctor."
+   },
+   {
+    "t": "@ask",
+    "tr": "@search",
+    "l": "Ask who has an interest in menopause.",
+    "r": "Or a Menopause Society Certified Practitioner."
+   }
+  ],
+  "close": []
+ },
+ "V25": {
+  "format": "B",
+  "file": "2027-01-21-v25-next-appointment",
+  "label": "",
+  "bed": "bed-B",
+  "title": "For the next appointment",
+  "date": "Thursday",
+  "items": [
+   {
+    "text": "It started around March.",
+    "pre": "It started ar",
+    "t0": 0,
+    "t1": 0.9
+   },
+   {
+    "text": "Worse the week before my period.",
+    "t0": 1.4,
+    "t1": 2.8
+   },
+   {
+    "text": "Wine makes the nights worse.",
+    "t0": 3.3,
+    "t1": 4.6
+   },
+   {
+    "text": "I am not fine.",
+    "t0": 5.3,
+    "t1": 6.2
+   }
+  ],
+  "dimAt": 7.2,
+  "after": [
+   {
+    "t": 7.5,
+    "y": 520,
+    "text": "Specifics are easier to act on than *“I’m just tired.”*"
+   },
+   {
+    "t": 9.6,
+    "y": 900,
+    "cls": "y",
+    "text": "Write yours."
+   }
+  ],
+  "endAt": 11.6
+ },
+ "V26": {
+  "format": "A",
+  "file": "2027-01-22-v26-periods-heavy",
+  "label": "UK",
+  "bed": "bed-A",
+  "pre": "why are my periods suddenly so he",
+  "query": "why are my periods suddenly so heavy",
+  "typeEnd": 1.5,
+  "sugg": [
+   "…at 43",
+   "…and closer together",
+   "why did I skip a period"
+  ],
+  "suggAt": 1.9,
+  "clearAt": 4.3,
+  "lines": [
+   {
+    "t": 4.6,
+    "y": 470,
+    "text": "*Changes to periods* are often one of the first signs.",
+    "out": 8.2
+   },
+   {
+    "t": 6.2,
+    "cls": "small",
+    "text": "More or less often. Heavier or lighter.",
+    "out": 8.2
+   },
+   {
+    "t": 8.4,
+    "y": 470,
+    "text": "Any change that worries you is a reason to book. *Note the dates.*"
+   }
+  ],
+  "source": "Source: NHS.",
+  "srcAt": 4.6,
+  "endAt": 11.0
+ },
+ "V27": {
+  "format": "G",
+  "file": "2027-01-23-v27-what-women-report",
+  "label": "158 countries",
+  "bed": "bed-G",
+  "head": "Which do women *report most?*",
+  "timer": [
+   0.5,
+   5.5
+  ],
+  "revealAt": 5.7,
+  "revealStep": 0.3,
+  "hdOut": 5.9,
+  "cols": 1,
+  "tileTop": 780,
+  "tileGap": 158,
+  "tiles": [
+   {
+    "text": "Hot flashes",
+    "ok": false,
+    "dim": true
+   },
+   {
+    "text": "Fatigue",
+    "value": 83
+   },
+   {
+    "text": "Irritability",
+    "value": 80
+   }
+  ],
+  "reveal": [
+   {
+    "t": 6.4,
+    "y": 392,
+    "text": "Fatigue and irritability, among *women over 35.*"
+   },
+   {
+    "t": 7.4,
+    "y": 560,
+    "cls": "small",
+    "text": "Hot flashes are what most people expect: 71% name them. Mayo Clinic and Flo, 2026."
+   }
+  ],
+  "endAt": 10.4
+ },
+ "V28": {
+  "format": "A",
+  "file": "2027-01-24-v28-tired-all-the-time",
+  "label": "158 countries",
+  "bed": "bed-A",
+  "pre": "why am I so tired all the ti",
+  "query": "why am I so tired all the time",
+  "typeEnd": 1.4,
+  "sugg": [
+   "…even after sleeping",
+   "…at 44",
+   "…and irritable"
+  ],
+  "suggAt": 1.8,
+  "clearAt": 4.2,
+  "lines": [
+   {
+    "t": 4.5,
+    "y": 470,
+    "text": "*83%* of women over 35 in a study of 17,494 reported fatigue.",
+    "out": 8.0
+   },
+   {
+    "t": 6.0,
+    "cls": "small",
+    "text": "In perimenopause, exhaustion and fatigue topped the list.",
+    "out": 8.0
+   },
+   {
+    "t": 8.2,
+    "y": 470,
+    "text": "Tired all the time? *It counts.*"
+   }
+  ],
+  "source": "Mayo Clinic and Flo study, 2026.",
+  "srcAt": 4.5,
+  "endAt": 10.4
+ }
+}
