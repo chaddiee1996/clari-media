@@ -1,0 +1,191 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Fraunces;font-weight:600;src:url(fonts/Fraunces_600SemiBold.ttf)}
+@font-face{font-family:Fraunces;font-weight:700;src:url(fonts/Fraunces_700Bold.ttf)}
+@font-face{font-family:Fraunces;font-weight:800;src:url(fonts/Fraunces_800ExtraBold.ttf)}
+@font-face{font-family:Fraunces;font-weight:600;font-style:italic;src:url(fonts/Fraunces_600SemiBold_Italic.ttf)}
+@font-face{font-family:Fraunces;font-weight:500;font-style:italic;src:url(fonts/Fraunces_500Medium_Italic.ttf)}
+@font-face{font-family:Figtree;font-weight:600;src:url(fonts/Figtree_600SemiBold.ttf)}
+@font-face{font-family:Figtree;font-weight:700;src:url(fonts/Figtree_700Bold.ttf)}
+@font-face{font-family:Figtree;font-weight:800;src:url(fonts/Figtree_800ExtraBold.ttf)}
+:root{--paper:#F6F0E7;--ink:#24103A;--plum:#5B2D8E;--violet:#6B3FA0;--pink:#E0628F;--lilac:#D9CBEE}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper)}
+#stage{position:absolute;inset:0;overflow:hidden;background:var(--paper)}
+.abs{position:absolute}
+/* paper grain + warm vignette, drawn once */
+#grain{position:absolute;inset:0;opacity:.55;mix-blend-mode:multiply;pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 38%,rgba(255,255,255,0) 55%,rgba(120,80,40,.10) 100%)}
+.label{font:700 34px/1 Figtree;letter-spacing:.14em;text-transform:uppercase;color:var(--violet)}
+.over{font:600 50px/1.18 Figtree;color:var(--plum)}
+.big{font:700 150px/1.0 Fraunces;color:var(--ink);letter-spacing:-.02em}
+.card{border-radius:64px;box-shadow:0 30px 60px -20px rgba(60,20,90,.28),0 8px 18px -8px rgba(60,20,90,.18)}
+.dot{position:absolute;width:24px;height:24px;border-radius:50%}
+#src{font:600 40px/1.25 Figtree;color:#7A6A8C}
+.cap{font:700 54px/1.15 Figtree;color:var(--ink)}
+</style></head>
+<body><div id="stage">
+  <svg id="grain" width="1080" height="1920"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .25  0 0 0 .22 0"/></filter><rect width="1080" height="1920" filter="url(#n)"/></svg>
+  <div id="vig"></div>
+
+  <!-- label strip y 288..368 -->
+  <div id="strip" class="abs" style="left:120px;top:296px;width:768px;height:64px">
+    <img src="app/mark.svg" class="abs" style="left:-14px;top:-12px;width:88px;height:88px">
+    <div class="abs" style="left:74px;top:14px;font:600 40px/1 Fraunces;color:var(--ink)">Clari</div>
+    <div id="country" class="abs label" style="right:0;top:16px;padding:0;color:#8C7AA3">158 countries</div>
+  </div>
+
+  <!-- SCENE 1 -->
+  <div id="s1" class="abs" style="left:0;top:0;width:1080px;height:1920px">
+    <div id="s1over" class="abs over" style="left:120px;top:420px;width:768px">The most common<br>perimenopause <span id="hl" style="background:linear-gradient(transparent 58%,rgba(224,98,143,.32) 58%) no-repeat;background-size:0% 100%">symptom</span></div>
+    <div id="s1big" class="abs big" style="left:120px;top:560px;width:900px">isn&#8217;t hot<br>flashes.</div>
+    <div id="hotwrap" class="abs" style="left:120px;top:900px;width:440px;height:314px;transform-origin:30% 50%">
+      <img src="app/card_hot.png" class="abs card" style="left:0;top:0;width:440px;height:314px;border-radius:54px">
+    </div>
+    <div id="note" class="abs" style="left:610px;top:905px;width:278px;font:500 italic 50px/1.04 Fraunces;color:var(--pink)">what most people expect</div>
+    <svg id="arrow" class="abs" style="left:540px;top:1080px" width="160" height="140" viewBox="0 0 160 140"><path id="arrowp" d="M140 10 C 120 70, 80 100, 20 110 M20 110 L 52 92 M20 110 L 50 130" fill="none" stroke="#E0628F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+
+  <!-- SCENE 2 -->
+  <div id="s2" class="abs" style="left:0;top:0;width:1080px;height:1920px">
+    <div id="s2label" class="abs label" style="left:120px;top:420px">Mayo Clinic &amp; Flo study</div>
+    <div id="s2count" class="abs" style="left:120px;top:470px;font:700 150px/1 Fraunces;color:var(--ink);letter-spacing:-.02em"><span id="n17">0</span></div>
+    <div id="s2label2" class="abs label" style="left:120px;top:420px">Women in perimenopause</div>
+    <div id="s2sub" class="abs" style="left:120px;top:640px;font:600 italic 64px/1 Fraunces;color:var(--violet)">women in 158 countries</div>
+    <div id="s2pct" class="abs" style="left:108px;top:440px;font:800 300px/1 Fraunces;color:var(--ink);letter-spacing:-.04em"><span id="n95">0</span><span style="font-size:190px;letter-spacing:0">%</span></div>
+    <div id="s2rep" class="abs" style="left:120px;top:748px;font:600 italic 76px/1 Fraunces;color:var(--pink)">reported exhaustion.</div>
+    <div id="dots" class="abs" style="left:120px;top:868px;width:768px;height:200px"></div>
+    <div id="legend" class="abs" style="left:120px;top:1070px;font:600 40px/1 Figtree;color:#7A6A8C">Each dot is 1% of them.</div>
+    <div id="src" class="abs" style="left:120px;top:1130px;width:768px">Source: Mayo Clinic and Flo study,<br>journal Menopause, 2026. Self-reported.</div>
+  </div>
+
+  <!-- SCENE 3 -->
+  <div id="s3" class="abs" style="left:0;top:0;width:1080px;height:1920px">
+    <div id="s3a" class="abs big" style="left:120px;top:392px;font-size:108px">Tired all<br>the time?</div>
+    <div id="s3b" class="abs big" style="left:120px;top:392px;font-size:108px">It counts.</div>
+    <div id="s3c" class="abs" style="left:120px;top:508px;font:600 italic 92px/1 Fraunces;color:var(--pink)">Write it down.</div>
+    <div id="win" class="abs" style="left:120px;top:676px;width:768px;height:880px;border-radius:56px;overflow:hidden;background:#F3ECFB">
+      <div id="appframes" class="abs" style="left:0;top:0;width:768px;height:1665px"><div id="ripple" class="abs" style="width:120px;height:120px;border-radius:50%;border:5px solid rgba(107,63,160,.55);background:rgba(107,63,160,.12);z-index:5"></div></div>
+    </div>
+    <div id="winlabel" class="abs" style="left:150px;top:640px;z-index:3;padding:12px 22px;border-radius:40px;background:rgba(36,16,58,.86);font:700 30px/1 Figtree;letter-spacing:.12em;text-transform:uppercase;color:#FFF6EA">The real Clari app</div>
+  </div>
+
+  <!-- END TAG -->
+  <div id="end" class="abs" style="z-index:20;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(90% 60% at 50% 40%,#5A2A8C 0%,#2A1046 60%,#1B0A30 100%)">
+    <img id="endmark" src="app/mark.svg" class="abs" style="left:390px;top:560px;width:300px;height:300px">
+    <div id="endname" class="abs" style="left:0;width:1080px;top:880px;text-align:center;font:600 150px/1 Fraunces;color:#FFF6EA">Clari</div>
+    <div id="endline" class="abs" style="left:0;width:1080px;top:1060px;text-align:center;font:600 48px/1.2 Figtree;color:#E9DDF8">Your private symptom diary</div>
+    <div id="endfree" class="abs" style="left:0;width:1080px;top:1140px;text-align:center;font:700 40px/1.2 Figtree;color:#F7B8CF">Free to start on iPhone and Android</div>
+  </div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lin=(t,a,b)=>clamp((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);            // ease out cubic
+const eoq=x=>1-Math.pow(1-x,5);           // ease out quint (fast, settles)
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function set(el,{x=0,y=0,s=1,r=0,o=1}={}){el.style.transform=`translate(${x}px,${y}px) scale(${s}) rotate(${r}deg)`;el.style.opacity=o;}
+
+// dots: 20 x 5 = 100
+const D=[];const dots=$('dots');
+for(let i=0;i<100;i++){const d=document.createElement('div');d.className='dot';const c=i%20,r=Math.floor(i/20);
+ d.style.left=(c*38.4+7)+'px';d.style.top=(r*38.4+7)+'px';dots.appendChild(d);D.push(d);}
+// app frames
+const AF=[];const af=$('appframes');
+for(let i=0;i<132;i++){const im=document.createElement('img');im.src=`app2/a${String(i).padStart(3,'0')}.jpg`;
+ im.style.cssText='position:absolute;left:0;top:0;width:768px;height:1665px;display:none';af.appendChild(im);AF.push(im);}
+const fmt=n=>n.toLocaleString('en-GB');
+
+// timeline (seconds, voice already sped 1.06x)
+const T={s2:4.05, n17a:5.75, n17b:6.75, pct:7.72, rep:10.35, s3:11.35, app0:11.62, counts:12.95, write:13.86, pen:13.953, end:16.1};
+window.seek=function(t){
+  // ---------- scene 1 ----------
+  const s1out=eio(lin(t,T.s2-.05,T.s2+.45));
+  $('s1').style.opacity=1-lin(t,T.s2+.1,T.s2+.45);
+  set($('s1over'),{y:-60*s1out,o:1-s1out});
+  // headline: present at frame 0, gentle settle
+  const h=eoq(lin(t,0,.7));
+  const punch=Math.sin(Math.PI*lin(t,2.49,2.85));
+  set($('s1big'),{y:24*(1-h)-90*s1out,s:1.035-.035*h+.035*punch,o:1-s1out});$('s1big').style.transformOrigin='0% 50%';
+  $('hl').style.backgroundSize=(100*eio(lin(t,1.55,2.1)))+'% 100%';
+  $('s1').style.transform=`scale(${1+.02*lin(t,0,4.2)})`;$('s1').style.transformOrigin='50% 35%';
+  // the real card floats in from below, tilted, then flies left on the cut
+  const c=eoq(lin(t,0,.9)), out=eio(lin(t,T.s2-.1,T.s2+.4)), dim=eo(lin(t,2.6,3.2));
+  $('hotwrap').style.filter=`saturate(${1-.6*dim}) opacity(${1-.35*dim})`;
+  set($('hotwrap'),{x:-900*out,y:90*(1-c)+Math.sin(t*1.7)*6,r:-5+2*c-10*out,s:.94+.06*c});
+  const nt=eo(lin(t,2.55,3.05));
+  set($('note'),{x:30*(1-nt)-900*out,o:nt*(1-out)});
+  const ap=$('arrowp'),L=ap.getTotalLength?ap.getTotalLength():300;ap.style.strokeDasharray=L;ap.style.strokeDashoffset=L*(1-eo(lin(t,2.75,3.35)));
+  $('arrow').style.opacity=1-out;$('arrow').style.transform=`translateX(${-900*out}px)`;
+
+  // ---------- scene 2 ----------
+  const s2in=lin(t,T.s2,T.s2+.5), s2out=eio(lin(t,T.s3-.1,T.s3+.35));
+  $('s2').style.opacity=(t>=T.s2?1:0)*(1-lin(t,T.s3+.05,T.s3+.35));
+  const a=eoq(s2in);
+  const sw=eio(lin(t,T.pct-.25,T.pct+.15));              // swap count -> percentage
+  set($('s2label'),{y:20*(1-a),o:a*(1-sw)});
+  set($('s2count'),{y:60*(1-a)-60*sw,o:a*(1-sw)});
+  $('n17').textContent=fmt(Math.round(2000+15494*eo(lin(t,T.s2+.1,T.n17b))));
+  set($('s2sub'),{y:30*(1-eo(lin(t,T.s2+.5,T.s2+1.0)))-60*sw,o:eo(lin(t,T.s2+.5,T.s2+1.0))*(1-sw)});
+  const pa=eoq(lin(t,T.pct,T.pct+.5));
+  set($('s2label2'),{y:20*(1-pa),o:pa});
+  set($('s2pct'),{y:70*(1-pa)-40*s2out,s:.92+.08*back(clamp(pa)),o:pa*(1-s2out)});
+  $('n95').textContent=Math.round(95*eo(lin(t,T.pct,T.pct+.95)));
+  const ra=eo(lin(t,T.rep,T.rep+.45));
+  set($('s2rep'),{x:-24*(1-ra),o:ra*(1-s2out)});
+  // dots draw in as outlines, then fill pink as the count rises
+  for(let i=0;i<100;i++){const c=i%20,r=Math.floor(i/20);
+    const ap=eoq(lin(t,T.s2+.25+(c+r)*0.035,T.s2+.75+(c+r)*0.035));
+    const fill=i<95?lin(t,T.pct+.05+(c*0.03+r*0.06),T.pct+.25+(c*0.03+r*0.06)):0;
+    const wave=.13*Math.max(0,Math.sin(t*5.2-(c*.32+r*.5)))*lin(t,T.s2+1.2,T.s2+1.6);
+    const d=D[i];const s=(.2+.8*ap)*(1+.35*Math.sin(Math.PI*fill)+wave);
+    d.style.transform=`scale(${s})`;d.style.opacity=ap*(1-s2out);
+    d.style.background=fill>0?`rgba(224,98,143,${.25+.75*fill})`:'transparent';
+    d.style.border=fill>.5?'0':'3px solid #BBA6D6';}
+  $('legend').style.opacity=eo(lin(t,T.pct+.6,T.pct+1.1))*(1-s2out);
+  $('src').style.opacity=a*(1-s2out);
+  $('dots').style.transform=`translateY(${-40*s2out}px)`;
+  $('s2').style.transform=`scale(${1+.02*lin(t,T.s2,T.s3)})`;$('s2').style.transformOrigin='30% 40%';
+
+  // ---------- scene 3 ----------
+  const s3=lin(t,T.s3,T.s3+.6), s3e=eoq(s3);
+  $('s3').style.opacity=t>=T.s3?1:0;
+  const cA=eio(lin(t,T.counts-.15,T.counts+.2));
+  set($('s3a'),{y:50*(1-s3e)-40*cA,o:s3e*(1-cA)});
+  const cb=eoq(lin(t,T.counts-.05,T.counts+.4));
+  set($('s3b'),{y:40*(1-cb),o:cb});
+  const wc=eoq(lin(t,T.write,T.write+.45));
+  set($('s3c'),{x:-30*(1-wc),o:wc});
+  // window rises from the bottom, gentle push-in on the card
+  const wr=eoq(lin(t,T.s3+.05,T.s3+.75)), push=eio(lin(t,T.app0+.4,T.end));
+  const win=$('win');win.style.transform=`translateY(${700*(1-wr)}px)`;
+  const zoom=eio(lin(t,T.app0+.2,T.app0+1.0)), pan=eio(lin(t,T.pen+.05,T.pen+.6));
+  const oy=-117.2-(781-117.2)*pan;
+  const z2=eio(lin(t,T.pen+.45,T.pen+1.0));
+  af.style.transformOrigin=`${40+344*pan}px ${(560-oy)*(1-pan)+(1150)*pan}px`;af.style.transform=`translateY(${oy}px) scale(${1+.28*zoom*(1-pan)+.08*z2+.02*push*(1-pan)})`;
+  $('ripple').style.transformOrigin='center';
+  $('winlabel').style.opacity=eo(lin(t,T.s3+.6,T.s3+1.0));
+  const fi=clamp(Math.floor((t-T.app0)*30),0,131);
+  for(let i=0;i<132;i++)AF[i].style.display=i===fi?'block':'none';
+  // tap ripples at recording frames 18,34,50 -> css point (103,256.5) * (700/393)
+  const k=768/393;let ro=0,rs=0;
+  let rx=0,ry=0;for(const [f,x,y] of [[18,103,256.5],[34,103,256.5],[50,103,256.5],[70,166,330]]){const tt=T.app0+f/30;const p=lin(t,tt-.05,tt+.45);if(p>0&&p<1){rs=.4+1.1*eo(p);ro=Math.sin(Math.PI*clamp(p*1.4))*(1-p);rx=x*k;ry=y*k;}}
+  const rp=$('ripple');rp.style.left=(rx-60)+'px';rp.style.top=(ry-60)+'px';rp.style.transform=`scale(${rs})`;rp.style.opacity=ro;
+
+  // ---------- end tag ----------
+  const e=lin(t,T.end,T.end+.35);
+  const end=$('end');end.style.clipPath=`inset(${100*(1-eio(e))}% 0 0 0)`;end.style.opacity=t>=T.end?1:0;
+  const em=eoq(lin(t,T.end+.15,T.end+.75));
+  set($('endmark'),{y:40*(1-em),s:.8+.2*back(clamp(em)),o:em});
+  const en=eoq(lin(t,T.end+.3,T.end+.8));set($('endname'),{y:30*(1-en),o:en});
+  const el=eoq(lin(t,T.end+.45,T.end+.95));set($('endline'),{y:24*(1-el),o:el});set($('endfree'),{y:24*(1-el),o:el});
+  // label strip hides on the end tag
+  $('strip').style.opacity=1-lin(t,T.end,T.end+.2);
+  $('country').style.opacity=1-lin(t,T.s3-.1,T.s3+.2);
+};
+window.ready=Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>{}))]);
+seek(0);
+</script></body></html>
