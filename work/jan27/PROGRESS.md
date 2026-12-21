@@ -129,3 +129,4 @@ what has been built, pushed and scheduled. Update it after every step and push.
 - generationId: AW2TAhZR4FGLHmrCY79lIt9PS_vcrI6vCRBlNc9YJUtjH4egjV__xHGWIa8m5zB8loYUTmtA, taskTraceId 01a29927-f21c-74d6-a437-2eb2e640439a. Never resubmit; only query_tasks.
 - Post: engine/K.html + specs/K.json (hook "3:07am. Again.", NHS night-sweats line, "Write it down. Show your doctor the pattern.", real app check-in in phone 15s-19.7s, end tag). Film frames go to /home/claude/build/kfilm/f%04d.jpg (30 fps). Audio: Kling native sound 0-15s + bed + chime, no new ElevenLabs.
 - Post must carry the AI label (AI-generated person).
+- DONE 21 Dec: draft 1 chosen (consistent late-40s woman; draft 2 drifted younger in shot 4). HD job AU-DKf_rndkb9Qy3PW4kKVJ9xUz7vh-1EmonFVk0x7NuTPSjAPtoeru28pbfsTSyTNw-c7_p. Final: media/kling/Clari 3am Kling.mp4 (21.2s, 1080x1920, -16.5 LUFS) + raw Kling scene. Mix: tools/kmix.py. NOT scheduled.
