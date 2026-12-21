@@ -1,0 +1,72 @@
+{
+ "id": "K3",
+ "label": "",
+ "captions": false,
+ "endAt": 999,
+ "appAt": 15,
+ "dur": 19.4,
+ "film": {
+  "dir": "/home/claude/build/kf/K3",
+  "frames": 450
+ },
+ "lines": [
+  {
+   "t": 0,
+   "out": 5.2,
+   "y": 300,
+   "style": "box",
+   "text": "the GP said it's probably stress.\nagain."
+  },
+  {
+   "t": 5.2,
+   "out": 10.2,
+   "y": 300,
+   "style": "box",
+   "text": "about 1 in 3 midlife women\nweren't sure if perimenopause\nhad started"
+  },
+  {
+   "t": 5.2,
+   "out": 10.2,
+   "y": 570,
+   "style": "small",
+   "text": "source: The Menopause Society, 2026"
+  },
+  {
+   "t": 10.2,
+   "out": 15,
+   "y": 300,
+   "style": "box",
+   "text": "next time, take the pattern with you"
+  }
+ ],
+ "app": {
+  "rec": {
+   "dir": "/home/claude/build/rec_summary",
+   "taps": [],
+   "start": 0,
+   "end": 95,
+   "speed": 1.3
+  },
+  "lines": [
+   {
+    "t": 15,
+    "out": 17.9,
+    "y": 330,
+    "style": "box",
+    "text": "Clari turns your check-ins\ninto a summary for your GP"
+   },
+   {
+    "t": 17.9,
+    "y": 300,
+    "style": "box",
+    "text": "Clari, the symptom diary"
+   },
+   {
+    "t": 17.9,
+    "y": 402,
+    "style": "small",
+    "text": "free to start on iPhone and Android"
+   }
+  ]
+ }
+}

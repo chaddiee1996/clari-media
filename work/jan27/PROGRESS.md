@@ -130,3 +130,20 @@ what has been built, pushed and scheduled. Update it after every step and push.
 - Post: engine/K.html + specs/K.json (hook "3:07am. Again.", NHS night-sweats line, "Write it down. Show your doctor the pattern.", real app check-in in phone 15s-19.7s, end tag). Film frames go to /home/claude/build/kfilm/f%04d.jpg (30 fps). Audio: Kling native sound 0-15s + bed + chime, no new ElevenLabs.
 - Post must carry the AI label (AI-generated person).
 - DONE 21 Dec: draft 1 chosen (consistent late-40s woman; draft 2 drifted younger in shot 4). HD job AU-DKf_rndkb9Qy3PW4kKVJ9xUz7vh-1EmonFVk0x7NuTPSjAPtoeru28pbfsTSyTNw-c7_p. Final: media/kling/Clari 3am Kling.mp4 (21.2s, 1080x1920, -16.5 LUFS) + raw Kling scene. Mix: tools/kmix.py. NOT scheduled.
+
+## 21 Dec 15:50: Kling batch of 5 realistic videos (approved ~830 credits; drafts used 236)
+- taskTraceId 01a29946-0cb1-7ac5-a9e6-d5869f53615b. Never resubmit; use query_tasks, then draft_to_final_video on the best workRef.
+- K1 freezer hot flush 10s: AWnshnFFrK6jUjfUIpbswqaR8IsyV7P0TIP4ReJHWDUW5WtvqOdBE6q7EfrzQEuV6nn_0km6
+- K2 spreadsheet brain fog 12s: AQICK-G0LGnBEAHWmdNulPRv7gPzDm4vk3r_G1lIK1y48XMUBvqvGZ79IThNTixT0TcayRGW
+- K3 GP car park 15s: AexpAErjrB_lQrPSbyuTYNhm5xfXKGVmyTcj_QM72U_oJupt8_Nm972m3KjZbzDUCHpwBMD2
+- K4 dishwasher deadpan 10s: AT4t5aune1tZ4bbPkXmznWVObGCbfvMCWDXFmcNkl5yhB_EBJnQAWae8yWolgNp5oj77cc6y
+- K5 coat sleeve joint pain 12s: AQyaY_etVLtsXDIUytMeaplyfaXU45K8gIxR5Qlr7E_jJfv29PFw1R2Zvp74S8Duw-emytSE
+- Anti-slop rules: TikTok Sans centred native captions, lowercase, no em dashes / triplets / not-X-but-Y / question hooks / fake-precise times; no music on film part; AI actors never endorse the app; AI label on.
+- Post engine: engine/N.html, specs/N/K*.json, tools/kmix.py adapted (nmix.py).
+- Drafts chosen: K1 d2, K2 d2, K3 d2, K4 d1, K5 d2 (local /home/claude/build/kd). HD jobs (590 credits, batch total 826):
+  K1 AXFvvYso8HK4oX02Pg5i5EB8i985uYgT4oHyZEJ6243n8fDkXKN5rZ85K7yIQEstD3Vv1mUs
+  K2 AZQdXa1IPP53yA3A06lQ0B2htwPGR2zZYhjtrlTOSiGsLGtZAO_uBTLZx1ohckPTCVGHTHue
+  K3 ATv_AeZAmxMtEG4ETGldR7DQPnKPrRds89JKLv712_uACUFs0JgJcQRSqPjjFuiFfyPo28al
+  K4 AZcCHPHWEOPllpbXvq8s_lp4Pu2sM-3ZSSHUTVRkOvvUB4kYqOzQhVLDendKOMSEMjrCAn6e
+  K5 AdvUOKSFuCdlunjkSAqLgYnITO_I3VxWvh4vkJqeRBkVoOVywAa172ziVMODmKTJAwuDeodM
+- DONE 21 Dec: 5 finals in media/kling ("Clari Kling <name>.mp4" + cover), raw HD clips in media/kling/raw. Captions in specs/N/captions.json. Total Kling spend this batch 826; NOT scheduled.

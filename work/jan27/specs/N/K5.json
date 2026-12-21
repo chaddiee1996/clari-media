@@ -1,0 +1,106 @@
+{
+ "id": "K5",
+ "label": "",
+ "captions": false,
+ "endAt": 999,
+ "appAt": 12,
+ "dur": 16.4,
+ "film": {
+  "dir": "/home/claude/build/kf/K5",
+  "frames": 360
+ },
+ "lines": [
+  {
+   "t": 0,
+   "out": 4.2,
+   "y": 300,
+   "style": "box",
+   "text": "48 and losing a fight with a coat"
+  },
+  {
+   "t": 4.2,
+   "out": 8.4,
+   "y": 300,
+   "style": "box",
+   "text": "the shoulder said no"
+  },
+  {
+   "t": 8.4,
+   "out": 12,
+   "y": 300,
+   "style": "box",
+   "text": "joint pain is on the NHS list\nof perimenopause symptoms"
+  }
+ ],
+ "app": {
+  "rec": {
+   "dir": "/home/claude/build/rec_checkin",
+   "taps": [
+    [
+     26,
+     103.25,
+     414.5
+    ],
+    [
+     35,
+     69.44,
+     216.5
+    ],
+    [
+     45,
+     289.75,
+     457.5
+    ],
+    [
+     69,
+     103.25,
+     391.5
+    ],
+    [
+     91,
+     103.25,
+     391.5
+    ],
+    [
+     124,
+     78.8,
+     282
+    ],
+    [
+     133,
+     309.49,
+     282
+    ],
+    [
+     165,
+     213.5,
+     686
+    ]
+   ],
+   "start": 30,
+   "end": 180,
+   "speed": 1.7
+  },
+  "lines": [
+   {
+    "t": 12,
+    "out": 14.9,
+    "y": 330,
+    "style": "box",
+    "text": "log the sore days\nand spot the pattern"
+   },
+   {
+    "t": 14.9,
+    "y": 300,
+    "style": "box",
+    "text": "Clari, the symptom diary"
+   },
+   {
+    "t": 14.9,
+    "y": 402,
+    "style": "small",
+    "text": "free to start on iPhone and Android"
+   }
+  ]
+ }
+}

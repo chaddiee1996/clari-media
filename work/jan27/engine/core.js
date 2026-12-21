@@ -59,7 +59,7 @@ html,body{width:1080px;height:1920px;overflow:hidden}
     // end tag 1.5 s
     const end = E.el('div'); end.id = 'endtag';
     end.innerHTML = `<img id="em" src="assets/mark.svg" class="abs" style="left:400px;top:600px;width:280px;height:280px"><div id="en" class="abs" style="left:0;width:1080px;top:900px;text-align:center;font:600 140px/1 Fraunces;color:#FFF6EA">Clari</div><div id="el1" class="abs" style="left:0;width:1080px;top:1070px;text-align:center;font:600 46px/1.2 Figtree;color:#E9DDF8">Your private symptom diary</div><div id="el2" class="abs" style="left:0;width:1080px;top:1140px;text-align:center;font:700 40px/1.2 Figtree;color:#F7B8CF">Free to start on iPhone and Android</div>`;
-    const fontsLoaded = Promise.all(['600 40px Fraunces','700 40px Fraunces','800 40px Fraunces','italic 600 40px Fraunces','italic 500 40px Fraunces','600 40px Figtree','700 40px Figtree','800 40px Figtree','700 40px Caveat','600 40px Caveat'].map(f => document.fonts.load(f)));
+    const fontsLoaded = Promise.all(['600 40px Fraunces','700 40px Fraunces','800 40px Fraunces','italic 600 40px Fraunces','italic 500 40px Fraunces','600 40px Figtree','700 40px Figtree','800 40px Figtree','700 40px Caveat','600 40px Caveat','600 40px TT','700 40px TT','800 40px TT'].map(f => document.fonts.load(f)));
     window.ready = fontsLoaded.then(() => {
     window.FORMAT.build(S, E.stage);
     const ink = S.stripInk || '#24103A';

@@ -1,0 +1,65 @@
+{
+ "id": "K4",
+ "label": "",
+ "captions": false,
+ "endAt": 999,
+ "appAt": 10,
+ "dur": 14.4,
+ "film": {
+  "dir": "/home/claude/build/kf/K4",
+  "frames": 300
+ },
+ "lines": [
+  {
+   "t": 0,
+   "out": 6.0,
+   "y": 300,
+   "style": "box",
+   "text": "someone loaded the dishwasher"
+  },
+  {
+   "t": 6.0,
+   "out": 10,
+   "y": 300,
+   "style": "box",
+   "text": "they know what they did"
+  }
+ ],
+ "app": {
+  "rec": {
+   "dir": "/home/claude/build/rec_insights",
+   "taps": [],
+   "start": 0,
+   "end": 42,
+   "speed": 0.45
+  },
+  "lines": [
+   {
+    "t": 10,
+    "out": 12.9,
+    "y": 300,
+    "style": "box",
+    "text": "irritability counts as a symptom"
+   },
+   {
+    "t": 10,
+    "out": 12.9,
+    "y": 402,
+    "style": "small",
+    "text": "80% of women over 35 reported it\n(Mayo Clinic and Flo study, 2026)"
+   },
+   {
+    "t": 12.9,
+    "y": 300,
+    "style": "box",
+    "text": "Clari, the symptom diary"
+   },
+   {
+    "t": 12.9,
+    "y": 402,
+    "style": "small",
+    "text": "free to start on iPhone and Android"
+   }
+  ]
+ }
+}
