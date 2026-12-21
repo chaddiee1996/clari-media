@@ -123,3 +123,9 @@ what has been built, pushed and scheduled. Update it after every step and push.
 | S6 | 2027-01-17 | story | yes | | 477052298 |
 | S7 | 2027-01-20 | story | yes | | 477052599 |
 | S8 | 2027-01-24 | story | yes | | 477053137 |
+
+## 21 Dec: Kling showcase video "3:07am" (separate from the scheduled batch, NOT scheduled)
+- User approved: Kling 4.5 Preview text_to_video, 15s, 9:16, 480p, 2 drafts (60 credits used, 2,643 left), then upgrade the better draft to 1080p with draft_to_final_video (needs workRef with canUpscaleFinal=true).
+- generationId: AW2TAhZR4FGLHmrCY79lIt9PS_vcrI6vCRBlNc9YJUtjH4egjV__xHGWIa8m5zB8loYUTmtA, taskTraceId 01a29927-f21c-74d6-a437-2eb2e640439a. Never resubmit; only query_tasks.
+- Post: engine/K.html + specs/K.json (hook "3:07am. Again.", NHS night-sweats line, "Write it down. Show your doctor the pattern.", real app check-in in phone 15s-19.7s, end tag). Film frames go to /home/claude/build/kfilm/f%04d.jpg (30 fps). Audio: Kling native sound 0-15s + bed + chime, no new ElevenLabs.
+- Post must carry the AI label (AI-generated person).

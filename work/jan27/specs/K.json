@@ -1,0 +1,114 @@
+{
+ "label": "",
+ "stripInk": "#FFF6EA",
+ "captions": false,
+ "endAt": 19.7,
+ "dur": 21.2,
+ "appAt": 15.0,
+ "film": {
+  "dir": "/home/claude/build/kfilm_test",
+  "frames": 450
+ },
+ "lines": [
+  {
+   "t": 0,
+   "out": 2.9,
+   "y": 400,
+   "cls": "big",
+   "text": "3:07am."
+  },
+  {
+   "t": 0.55,
+   "out": 2.9,
+   "y": 540,
+   "cls": "it",
+   "text": "Again."
+  },
+  {
+   "t": 3.2,
+   "out": 6.7,
+   "y": 400,
+   "cls": "mid",
+   "text": "Third night<br>this week."
+  },
+  {
+   "t": 7.2,
+   "out": 10.8,
+   "y": 400,
+   "cls": "mid",
+   "text": "Night sweats are on the NHS list of perimenopause symptoms."
+  },
+  {
+   "t": 7.6,
+   "out": 10.8,
+   "y": 750,
+   "cls": "src",
+   "text": "Source: NHS"
+  },
+  {
+   "t": 11.2,
+   "out": 14.7,
+   "y": 400,
+   "cls": "mid",
+   "text": "Write it down."
+  },
+  {
+   "t": 11.9,
+   "out": 14.7,
+   "y": 490,
+   "cls": "it",
+   "text": "Show your doctor the pattern."
+  }
+ ],
+ "app": {
+  "head": "Log it in seconds.<br>Even at 3am.",
+  "rec": {
+   "dir": "/home/claude/build/rec_checkin",
+   "start": 15,
+   "end": 214,
+   "speed": 1.7,
+   "taps": [
+    [
+     26,
+     103.25,
+     414.5
+    ],
+    [
+     35,
+     69.44,
+     216.5
+    ],
+    [
+     45,
+     289.75,
+     457.5
+    ],
+    [
+     69,
+     103.25,
+     391.5
+    ],
+    [
+     91,
+     103.25,
+     391.5
+    ],
+    [
+     124,
+     78.8,
+     282
+    ],
+    [
+     133,
+     309.49,
+     282
+    ],
+    [
+     165,
+     213.5,
+     686
+    ]
+   ]
+  }
+ }
+}
