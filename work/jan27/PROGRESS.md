@@ -147,3 +147,9 @@ what has been built, pushed and scheduled. Update it after every step and push.
   K4 AZcCHPHWEOPllpbXvq8s_lp4Pu2sM-3ZSSHUTVRkOvvUB4kYqOzQhVLDendKOMSEMjrCAn6e
   K5 AdvUOKSFuCdlunjkSAqLgYnITO_I3VxWvh4vkJqeRBkVoOVywAa172ziVMODmKTJAwuDeodM
 - DONE 21 Dec: 5 finals in media/kling ("Clari Kling <name>.mp4" + cover), raw HD clips in media/kling/raw. Captions in specs/N/captions.json. Total Kling spend this batch 826; NOT scheduled.
+
+## 26 Dec 10:35: gap filled, calendar now 26 Dec to 28 Jan (116 posts)
+- User asked why nothing was posting: last video was 8 Dec and the batch only started 28 Dec. All 104 earlier posts confirmed live and pending.
+- Scheduled the 6 Kling videos on TikTok + IG reels at 18:30, AI label on: K4 26 Dec, K1 27 Dec, K2 25 Jan, K3 26 Jan, K5 27 Jan, K6 28 Jan. Files: media/kling/post/. Ids in specs/scheduled.json.
+- K6 = the old "3:07am" film recut in native caption style, hook "changed the sheets twice this week" (specs/N/K6.json). The 3:07 version must not be posted.
+- Kling credits: 1,667 at last check (21 Dec). User prefers the Kling style over the graphic style.
